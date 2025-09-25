@@ -87,7 +87,7 @@ class NonOperasionalController extends Controller
                 if (gettype($invoice['deskripsi']) == 'string') {
                     $listOfGoodService = $goodService->addChild('GoodService');
                     $listOfGoodService->addChild('Opt', 'B');
-                    $listOfGoodService->addChild('Code', '000000');
+                    $listOfGoodService->addChild('Code', '060000');
                     $listOfGoodService->addChild('Name', $invoice['deskripsi']);
                     $listOfGoodService->addChild('Unit', 'UM.0033');
                     $listOfGoodService->addChild('Price', $invoice['jumlah'] / $invoice['unit']);
@@ -103,7 +103,7 @@ class NonOperasionalController extends Controller
                     foreach (array_keys($invoice['deskripsi']) as $key) {
                         $listOfGoodService = $goodService->addChild('GoodService');
                         $listOfGoodService->addChild('Opt', 'B');
-                        $listOfGoodService->addChild('Code', '000000');
+                        $listOfGoodService->addChild('Code', '060000');
                         $listOfGoodService->addChild('Name', $invoice['deskripsi'][$key]);
                         $listOfGoodService->addChild('Unit', 'UM.0033');
                         $listOfGoodService->addChild('Price', $invoice['jumlah'][$key] / $invoice['unit'][$key]);
@@ -281,7 +281,7 @@ class NonOperasionalController extends Controller
                     $vat = $otherTaxBase * 0.12;
                     $listOfGoodService = $goodService->addChild('GoodService');
                     $listOfGoodService->addChild('Opt', 'B');
-                    $listOfGoodService->addChild('Code', '000000');
+                    $listOfGoodService->addChild('Code', '200104');
                     $listOfGoodService->addChild('Name', $invoice['deskripsi']);
                     $listOfGoodService->addChild('Unit', 'UM.0033');
                     $listOfGoodService->addChild('Price', $invoice['jumlah']);
@@ -299,7 +299,7 @@ class NonOperasionalController extends Controller
                         $vat = $otherTaxBase * 0.12;
                         $listOfGoodService = $goodService->addChild('GoodService');
                         $listOfGoodService->addChild('Opt', 'A');
-                        $listOfGoodService->addChild('Code', '000000');
+                        $listOfGoodService->addChild('Code', '870800');
                         $listOfGoodService->addChild('Name', $invoice['deskripsi'][$key]);
                         $listOfGoodService->addChild('Unit', $attr['units'][$invoice['satuan'][$key]] ?? 'UM.0033');
                         $listOfGoodService->addChild('Price', number_format(intval($invoice['jumlah'][$key]) / floatval($invoice['qty'][$key]), 2, '.', ''));
@@ -318,7 +318,7 @@ class NonOperasionalController extends Controller
                     $vat = $otherTaxBase * 0.12;
                     $listOfGoodService = $goodService->addChild('GoodService');
                     $listOfGoodService->addChild('Opt', 'A');
-                    $listOfGoodService->addChild('Code', '000000');
+                    $listOfGoodService->addChild('Code', '870800');
                     $listOfGoodService->addChild('Name', $invoice['deskripsi']);
                     $listOfGoodService->addChild('Unit', 'UM.0033');
                     $listOfGoodService->addChild('Price', intval($invoice['jumlah']) / floatval($invoice['qty']));

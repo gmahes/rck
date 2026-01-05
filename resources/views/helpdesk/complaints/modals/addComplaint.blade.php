@@ -30,7 +30,7 @@
                             <div class="row mt-2">
                                 <div class="col-4 my-auto">
                                     <label for="user" class="form-label">Pelapor<p class="d-inline fw-bold">*</p>
-                                        </label>
+                                    </label>
                                 </div>
                                 <div class="col-8 mt-1">
                                     <select name="user" id="user" class="selectpicker form-control form-control-sm"
@@ -83,7 +83,7 @@
                                     <label for="foto" class="form-label">Gambar Pendukung</label>
                                 </div>
                                 <div class="col-8">
-                                    @livewire('upload-photo')
+                                    @livewire('upload-photo', ['nik' => Auth::user()->userDetail->nik])
                                 </div>
                             </div>
                         </div>

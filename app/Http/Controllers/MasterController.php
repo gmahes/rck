@@ -28,7 +28,7 @@ class MasterController extends Controller
                 ->where('user_auth.role', '!=', 'superadmin')
                 ->orderBy('user_detail.fullname')
                 ->get(['user_detail.*']),
-            'positions' => Positions::all()->whereNotIn('name', ['superadmin'])->sortBy('name'),
+            'positions' => Auth::user()->userDetail->position->name == 'Admin IT' ? Positions::all()->whereNotIn('name', ['superadmin', 'Admin IT'])->sortBy('name') : Positions::all()->whereNotIn('name', ['superadmin'])->sortBy('name'),
 
 
         ];

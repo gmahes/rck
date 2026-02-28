@@ -42,6 +42,7 @@
                                     <thead class="table-dark">
                                         <tr class="text-center">
                                             <th data-width="165" class="fw-bold">Trouble ID</th>
+                                            <th data-width="105">Tanggal</th>
                                             @if (Auth::user()->role != 'user' or
                                             Auth::user()->userDetail->position->name == 'Teknisi IT')
                                             <th>Pengguna</th>
@@ -62,6 +63,7 @@
                                         @include('helpdesk.complaints.modals.setTechnicians')
                                         <tr>
                                             <td>{{ $item->troubleID }}</td>
+                                            <td>{{ $item->created_at->format('d-m-Y') }}</td>
                                             @if (Auth::user()->role != 'user' or
                                             Auth::user()->userDetail->position->name
                                             == 'Teknisi IT')

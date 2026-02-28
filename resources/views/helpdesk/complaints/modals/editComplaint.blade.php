@@ -25,7 +25,18 @@
                                 <div class="col-8">
                                     <input type="text" class="form-control form-control-sm"
                                         id="troubleID{{ $item->troubleID }}" placeholder="Masukkan Permasalahan"
-                                        readonly value="{{ $item->troubleID }}" disabled>
+                                        readonly value="{{ $item->troubleID }}">
+                                </div>
+                            </div>
+                            <div class="row mt-2">
+                                <div class="col-4 my-auto">
+                                    <label for="created_at{{ $item->troubleID }}" class="form-label">Tgl
+                                        Pengaduan</label>
+                                </div>
+                                <div class="col-8">
+                                    <input type="text" class="form-control form-control-sm"
+                                        id="created_at{{ $item->troubleID }}" placeholder="Masukkan Permasalahan"
+                                        readonly value="{{ $item->created_at->format('d-m-Y') }}">
                                 </div>
                             </div>
                             <div class="row mt-1">
@@ -36,7 +47,7 @@
                                 <div class="col-8 mt-1">
                                     <input type="text" class="form-control form-control-sm"
                                         id="user{{ $item->troubleID }}" name="user"
-                                        value="{{ $item->userDetail->fullname }}" disabled>
+                                        value="{{ $item->userDetail->fullname }}">
                                 </div>
                             </div>
                             <div class="row mt-2">
@@ -88,7 +99,7 @@
                                 <div class="col-8 mt-1">
                                     <input type="text" class="form-control form-control-sm"
                                         id="technician{{ $item->troubleID }}" name="technician"
-                                        value="{{ $item->technician->fullname }}" disabled>
+                                        value="{{ $item->technician->fullname }}" readonly>
                                 </div>
                             </div>
                             <div class="row mt-2">
@@ -111,7 +122,7 @@
                                 <div class="col-8">
                                     <input type="text" class="form-control form-control-sm"
                                         id="technician{{ $item->troubleID }}" name="technician"
-                                        value="{{ $item->technician->fullname }}" disabled>
+                                        value="{{ $item->technician->fullname }}" readonly>
                                 </div>
                             </div>
                             @endif
@@ -128,6 +139,19 @@
                                 </div>
                             </div>
                             @endif
+                            @endif
+                            @if ($item->status == 'Finished')
+                            <div class="row mt-2">
+                                <div class="col-4 my-auto">
+                                    <label for="updated_at{{ $item->troubleID }}" class="form-label">Tgl
+                                        Penyelesaian</label>
+                                </div>
+                                <div class="col-8">
+                                    <input type="text" class="form-control form-control-sm"
+                                        id="updated_at{{ $item->troubleID }}" name="updated_at" readonly
+                                        value="{{ $item->updated_at->format('d-m-Y') }}">
+                                </div>
+                            </div>
                             @endif
                         </div>
                         <div class="col">

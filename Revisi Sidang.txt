@@ -1,0 +1,16 @@
+Web
+- Tanggal pengajuan
+- Tanggal diproses
+- Tanggal selesai
+- Surat Penugasan dan Tanggal penugasan
+
+Laporan
+- Tanggal pengajuan
+- Tanggal diproses
+- Tanggal selesai
+- Surat Penugasan dan Tanggal penugasan
+- Penulisan bahasa asing cetak miring
+- Penomoran halaman 20
+- Wawancara cantumkan detail wawancara dilakukan dengan siapa
+- Tambahkan sequence diagram dan class diagram, hapus struktur navigasi
+- black box testing tidak menunjukkan field mana yang harus diperbaiki

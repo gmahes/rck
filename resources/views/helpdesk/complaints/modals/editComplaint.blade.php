@@ -35,8 +35,8 @@
                                 </div>
                                 <div class="col-8">
                                     <input type="text" class="form-control form-control-sm"
-                                        id="created_at{{ $item->troubleID }}" placeholder="Masukkan Permasalahan"
-                                        readonly value="{{ $item->created_at->format('d-m-Y') }}">
+                                        id="created_at{{ $item->troubleID }}" readonly
+                                        value="{{ $item->created_at->format('d-m-Y') }}">
                                 </div>
                             </div>
                             <div class="row mt-1">

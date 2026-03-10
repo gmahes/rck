@@ -26,6 +26,15 @@
                                         placeholder="Masukkan Permasalahan" readonly value="{{ $troubleID }}" disabled>
                                 </div>
                             </div>
+                            <div class="row mt-2">
+                                <div class="col-4 my-auto">
+                                    <label for="date" class="form-label">Tgl Pengaduan</label>
+                                </div>
+                                <div class="col-8">
+                                    <input type="date" class="form-control form-control-sm" id="date" readonly
+                                        value="{{ date('Y-m-d') }}">
+                                </div>
+                            </div>
                             @if (Auth::user()->role != 'user')
                             <div class="row mt-2">
                                 <div class="col-4 my-auto">

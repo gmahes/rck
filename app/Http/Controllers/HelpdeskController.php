@@ -2,9 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use Carbon\Carbon;
-use Maatwebsite\Excel\Facades\Excel;
-use DOMDocument;
 use App\Models\Complaint;
 use App\Models\ComplaintCategories;
 use App\Models\UserDetail;

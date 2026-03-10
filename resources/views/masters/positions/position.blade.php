@@ -63,12 +63,14 @@
                             </div>
                         </div>
                         <div class="card-body">
-                            <form action="{{ route('add-position') }}" method="POST">
+                            <form action="{{ route('add-position') }}" method="POST" class="needs-validation"
+                                novalidate>
                                 @csrf
                                 <div class="mb-3 mt-2">
                                     <label for="positionName" class="form-label">Nama Jabatan</label>
                                     <input type="text" class="form-control form-control-sm" id="positionName"
                                         name="positionName" required autocomplete="off">
+                                    <div class="invalid-feedback small">Masukkan Nama Jabatan</div>
                                 </div>
                                 <div class="d-flex justify-content-end">
                                     <button type="submit" class="btn btn-sm btn-primary">Tambah</button>

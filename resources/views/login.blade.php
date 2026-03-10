@@ -76,14 +76,14 @@
                                             <label for="yourUsername" class="form-label">Username</label>
                                             <input type="text" name="username" class="form-control" id="yourUsername"
                                                 required autocomplete="off">
-                                            <div class="invalid-feedback">Please enter your username.</div>
+                                            <div class="invalid-feedback">Masukkan Username</div>
                                         </div>
 
                                         <div class="col-12">
                                             <label for="yourPassword" class="form-label">Password</label>
                                             <input type="password" name="password" class="form-control"
                                                 id="yourPassword" required autocomplete="off">
-                                            <div class="invalid-feedback">Please enter your password!</div>
+                                            <div class="invalid-feedback">Masukkan Password</div>
                                         </div>
                                         <div class="col-12">
                                             <button class="btn btn-primary w-100" type="submit">Login</button>

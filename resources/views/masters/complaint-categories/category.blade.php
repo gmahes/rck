@@ -63,12 +63,14 @@
                             </div>
                         </div>
                         <div class="card-body">
-                            <form action="{{ route('add-category') }}" method="POST">
+                            <form action="{{ route('add-category') }}" method="POST" class="needs-validation"
+                                novalidate>
                                 @csrf
                                 <div class="mb-3 mt-2">
                                     <label for="categoryName" class="form-label">Nama Kategori</label>
                                     <input type="text" class="form-control form-control-sm" id="categoryName"
                                         name="categoryName" required autocomplete="off">
+                                    <div class="invalid-feedback small">Masukkan Nama Kategori</div>
                                 </div>
                                 <div class="mb-3">
                                     <label for="categoryType" class="form-label">Jenis Kategori</label>

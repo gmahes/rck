@@ -11,7 +11,8 @@
                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body text-start text-dark">
-                <form action="{{ route('add-employee') }}" method="POST" autocomplete="off">
+                <form action="{{ route('add-employee') }}" method="POST" autocomplete="off" class="needs-validation"
+                    novalidate>
                     @csrf
                     @if (Auth::user()->role == 'administrator')
                     <input type="hidden" name="role" value="user">
@@ -24,6 +25,7 @@
                             <div class="col-8">
                                 <input type="text" class="form-control form-control-sm" id="username"
                                     placeholder="Masukkan Username" name="username" required>
+                                <div class="invalid-feedback small">Masukkan Username</div>
                             </div>
                         </div>
                     </div>
@@ -35,6 +37,7 @@
                             <div class="col-8">
                                 <input type="text" class="form-control form-control-sm" id="nik"
                                     placeholder="Masukkan NIK" name="nik" required>
+                                <div class="invalid-feedback">Masukkan NIK</div>
                             </div>
                         </div>
                     </div>
@@ -47,6 +50,7 @@
                             <div class="col-8">
                                 <input type="text" class="form-control form-control-sm" id="fullname"
                                     placeholder="Masukkan Nama Lengkap" name="fullname" required>
+                                <div class="invalid-feedback">Masukkan Nama Lengkap</div>
                             </div>
                         </div>
                     </div>
@@ -66,6 +70,7 @@
                                     </option>
                                     @endforeach
                                 </select>
+                                <div class="invalid-feedback">Pilih Jabatan</div>
                             </div>
                         </div>
                     </div>
@@ -84,6 +89,7 @@
                                     </option>
                                     @endforeach
                                 </select>
+                                {{-- <div class="invalid-feedback">Pilih Role</div> --}}
                             </div>
                         </div>
                     </div>
